@@ -85,28 +85,38 @@ const PN=small?120:240,pp=new Float32Array(PN*3),seed=[...Array(PN)].map(()=>[Ma
 const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(pp,3));
 const pmt=new T.PointsMaterial({color:0xbfdcff,size:.026,transparent:true,opacity:0,depthWrite:false});H.add(new T.Points(pg,pmt));
 
-let W=0,Hh=0,cur=null,mx=0,my=0,tx=0,ty=0,drag=0,dv=0,down=null,vis=true,mob=false;const t0=performance.now();
-function size(){const w=cv.clientWidth,h=cv.clientHeight;if(w===W&&h===Hh)return;W=w;Hh=h;mob=w<760;R.setPixelRatio(Math.min(devicePixelRatio||1,mob?1.6:1.75));R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+let W=0,Hh=0,cur=null,mx=0,my=0,tx=0,ty=0,drag=0,dv=0,down=null,vis=true,mob=false,z0=[0,1],z1=[0,1];
+const port=matchMedia('(max-width:759px) and (orientation:portrait)'),VH=2*7*Math.tan(Math.PI*16/180);
+/* telefonda tish joyi: tepa va past chegara (px) ichiga sig'diriladi. Tish balandligi ~2.95, eni ~1.9 birlik */
+function fit(a,b){const k=Math.min((b-a)/Hh*VH/3.05,W/Hh*VH/2.15);return[(.5-(a+b)/2/Hh)*VH+.13*k,k]}
+function zones(){if(!mob)return;const bar=78,tx=Math.max(...[...document.querySelectorAll('.step>div')].map(e=>e.offsetHeight));
+ z1=fit(96,Hh-tx-88-14);
+ const ac=document.querySelector('.acts').getBoundingClientRect().bottom+scrollY-document.getElementById('stage').getBoundingClientRect().top-scrollY,top=ac+14,k=Math.min(.66,W/Hh*VH/2.3);z0=[(.5-top/Hh)*VH-1.32*k,k]}
+const t0=performance.now();
+function size(){const w=cv.clientWidth,h=cv.clientHeight;if(w===W&&h===Hh)return;W=w;Hh=h;mob=port.matches;R.setPixelRatio(Math.min(devicePixelRatio||1,mob?1.6:1.75)*qual);R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();zones()}
 addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5;if(down!==null){dv=(e.clientX-down)*.008;drag+=dv;down=e.clientX}},{passive:true});
 const hero=document.getElementById('hero');hero.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&!e.target.closest('a,button'))down=e.clientX});addEventListener('pointerup',()=>down=null);
 new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)requestAnimationFrame(loop)}).observe(cv);
-let run=false;
-function loop(now){if(!vis){run=false;return}run=true;frame(now);requestAnimationFrame(loop)}
+/* sekin qurilmada tiniqlikni bosqichma-bosqich pasaytiradi */
+let qual=1,slow=0,cnt=0;
+function adapt(ms){if(ms>200)return;slow+=ms;if(++cnt<24)return;const avg=slow/cnt;slow=cnt=0;if(avg>21&&qual>.55){qual=Math.max(.55,qual*.82);W=0}}
+let run=false,lt=0;
+function loop(now){if(!vis){run=false;return}if(run&&now-t0>1500)adapt(now-lt);lt=now;run=true;frame(now);requestAnimationFrame(loop)}
 function frame(now){size();
- const goal=window.storyT?window.storyT():0;cur=cur===null||calm?goal:cur+(goal-cur)*.11;const t=cur,sec=(now-t0)/1000,intro=calm?1:1-Math.pow(1-cl(sec/1.7),4);
+ const goal=window.storyT?window.storyT():0;const dt=Math.min(.1,(now-(frame.p||now))/1000);frame.p=now;cur=cur===null||calm?goal:cur+(goal-cur)*(1-Math.exp(-dt*(mob?11:7)));const t=cur,sec=(now-t0)/1000,intro=calm?1:1-Math.pow(1-cl(sec/1.7),4);
  mx+=(tx-mx)*.06;my+=(ty-my)*.06;if(down===null){drag+=dv;dv*=.94;if(t>.4)drag*=.94}
  U.uStain.value=ss(.3,.72,t);U.uLine.value=mix(1.45,-.5,ss(.9,1.38,t));U.uOn.value=ss(.86,.93,t)*(1-ss(1.33,1.42,t));
  U.uShade.value=t<1.6?1-.78*ss(.3,.72,t):.22+.78*ss(1.85,2.3,t);
  const z=ss(1.6,1.95,t)*(1-ss(2.25,2.5,t));U.uZoom.value=z;zoom.intensity=z*3;mat.envMapIntensity=mix(.95,.22,z);key.intensity=mix(.7,.08,z);U.uSw.value=calm?0:Math.sin(sec*1.4)*.75;zoom.position.set(Math.sin(sec*1.4)*1.8,.8,2.6);
- const c=ss(2.5,3.02,t);C.position.y=(1-c)*1.7;C.rotation.y=(1-c)*1.2;cm.opacity=ss(2.45,2.65,t);C.visible=cm.opacity>.01;
+ const c=ss(2.5,3.02,t);C.position.y=(1-c)*(mob?.5:1.7);C.rotation.y=(1-c)*1.2;cm.opacity=mob?ss(2.6,2.85,t):ss(2.45,2.65,t);C.visible=cm.opacity>.01;
  const q=ss(3.5,3.95,t);gem.visible=q>.01;gem.position.set(mix(1.3,.18,q),mix(1.7,.5,q),mix(2,gz+.012,q));gem.scale.setScalar(ss(3.45,3.7,t)*1.1);gem.rotation.z=(1-q)*9;
  sp.visible=q>.96;sp.position.set(.2,.54,gz+.14);const tw=calm?.6:.45+.35*Math.abs(Math.sin(sec*1.7));sp.scale.setScalar(tw);
  pmt.opacity=U.uOn.value*.9;if(U.uOn.value>.01){for(let i=0;i<PN;i++){const s=seed[i],k=(sec*.55+s[1])%1,r=.82+k*.95;pp[i*3]=Math.cos(s[0])*r;pp[i*3+1]=U.uLine.value+s[2]*.16-k*k*.5;pp[i*3+2]=Math.sin(s[0])*r}pg.attributes.position.needsUpdate=true}
- const h=ss(0,.6,t),bob=calm?0:Math.sin(sec*.9)*.045;
- if(mob){const k=innerHeight<700?.9:1;G.position.set(0,mix(-.98,.86,h)*k+bob,0);G.scale.setScalar(mix(.66,.6,h)*mix(.6,1,intro))}
+ const h=mob?ss(.14,.52,t):ss(0,.6,t),bob=calm?0:Math.sin(sec*.9)*(mob?.02:.045);
+ window.toothH=h;if(mob){if(window.pinText)pinText();G.position.set(0,mix(z0[0],z1[0],h)+bob,0);G.scale.setScalar(mix(z0[1],z1[1],h)*mix(.6,1,intro))}
  else{const f=cl(cam.aspect/1.6,.72,1.15);G.position.set(mix(1.32,1.18,h)*f,mix(.12,.12,h)+bob,0);G.scale.setScalar(mix(1.12,1,h)*mix(.6,1,intro)*cl(f,.8,1));if(cam.aspect<1.15){G.position.x=.62*cam.aspect/.745+.12;G.scale.setScalar(.72*mix(.6,1,intro))}}
  H.rotation.y=t*Math.PI/2+mx*.5+drag+(1-intro)*-3.2-.28*(1-h);G.rotation.set(.2+my*.22,0,mix(-.2,-.06,h));
  R.render(S,cam)}
-document.documentElement.classList.add('gl');
+document.documentElement.classList.add('gl');dispatchEvent(new Event('resize'));if(document.fonts)document.fonts.ready.then(zones);
 addEventListener('resize',()=>{if(!run)frame(performance.now())});
 })();

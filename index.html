@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dr Mirjalol — estetik stomatolog, Chilonzor 83, Toshkent</title>
-<meta name="description" content="Mirjalol Alisherovich, estetik stomatolog va xirurg-ortoped. Tozalash, Zoom 4, sirkoniy, breket, implant. Narxlar ochiq. Chilonzor 83, Bunyodkor stadioni orqasida.">
+<meta name="description" content="Tish davolash, tozalash, oqartirish, sirkoniy, breket, implant. Narxlari saytda yozilgan. Chilonzor 83, Bunyodkor stadioni orqasida.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#e8eef5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@ section{padding-block:clamp(80px,11vw,168px)}
 .sub{color:var(--mut);max-width:52ch;margin-top:20px}
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;border-radius:999px;border:0;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;isolation:isolate}
 .btn:before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:translateY(101%);transition:transform .5s var(--ease)}
-.btn:hover:before{transform:none}
+@media(hover:hover){.btn:hover:before{transform:none}}.btn:active{scale:.97}.btn{transition:scale .2s}
 .btn.l{background:#fff;color:var(--ink)}.btn.l:before{background:var(--ice)}
 .demo{position:relative;z-index:30;background:var(--ink);color:#d5e0f0;font-size:13px;text-align:center;padding:8px 16px}
 header{position:sticky;top:0;z-index:25;height:76px;margin-bottom:-76px;display:flex;align-items:center;gap:30px;transition:color .4s,transform .45s var(--ease),background .4s}
@@ -50,7 +50,7 @@ h1 i{display:block;font-style:normal}
 .ava{flex:none;width:clamp(76px,9vw,132px);aspect-ratio:1;padding:0;border:0;border-radius:50%;background:#fff;box-shadow:0 0 0 4px #fff,0 10px 26px #1c3d7a2e;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .55s cubic-bezier(.3,1.5,.5,1),box-shadow .45s}
 .ava img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
 @media(min-width:600px){.top{--h:clamp(39px,7.1vw,116px);gap:0;align-items:flex-start}.ava{width:calc(var(--h)*1.12);transform-origin:10% 95%;margin:calc(var(--h)*-.08) 0 0 calc(var(--h)*-.72)}}
-@media(max-width:374px){.top h1{font-size:10vw}.ava{width:60px}}
+@media(max-width:374px){.top h1{font-size:10vw}.ava{width:60px}.acts .btn{font-size:14.5px!important;padding-inline:8px!important}}
 .js .ava img{animation:av .9s .45s var(--ease) both}@keyframes av{from{opacity:0;transform:scale(.6)}}
 .ava.on,.ava:focus-visible{transform:scale(1.18);box-shadow:0 0 0 4px #fff,0 18px 44px #1c3d7a4d}
 @media(hover:hover){.ava:hover{transform:scale(1.18);box-shadow:0 0 0 4px #fff,0 18px 44px #1c3d7a4d}}
@@ -82,6 +82,7 @@ h1 i{display:block;font-style:normal}
 .rows{margin-top:clamp(36px,5vw,72px);}
 .row:first-child{border-top:1px solid var(--line)}
 .row{position:relative;display:grid;grid-template-columns:44px 1fr auto auto;gap:18px;align-items:center;border-bottom:1px solid var(--line);margin-inline:-18px;padding-inline:18px;transition:background .35s}
+.row .n:after{content:"";position:absolute;inset:0;cursor:pointer}.row .q{position:relative;z-index:1}
 .row label{position:static;display:contents;cursor:pointer}
 .row input{appearance:none;width:28px;height:28px;border:1.5px solid #8b9db5;border-radius:50%;cursor:pointer;transition:.25s;display:grid;place-items:center;margin:0}
 .row input:before{content:"";width:12px;height:7px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) scale(0);transition:transform .3s var(--ease);margin-top:-4px}
@@ -89,10 +90,10 @@ h1 i{display:block;font-style:normal}
 .row .n{padding:24px 0;font:400 clamp(17px,1.75vw,25px)/1.25 Unbounded;letter-spacing:-.035em}
 .row .n small{display:block;font:400 15px/1.45 Onest;letter-spacing:0;color:var(--mut);margin-top:5px}
 .row .c{font-size:clamp(16px,1.4vw,20px);font-weight:500;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
-.row:hover,.row.sel{background:#f0f5fc}
-.q{display:flex;align-items:center;visibility:hidden;width:112px;justify-content:space-between}
+.row.sel{background:#f0f5fc}@media(hover:hover){.row:hover{background:#f0f5fc}}
+.q{display:flex;align-items:center;visibility:hidden;width:132px;justify-content:space-between}
 .row.sel .q.y{visibility:visible}
-.q button{width:36px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--blue)}
+.q button{width:44px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--blue)}
 .tot{position:sticky;bottom:18px;z-index:5;margin-top:28px;background:var(--ink);color:#fff;border-radius:28px;padding:20px 22px 20px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 36px}
 .tot>div{flex:1 1 300px}.tot span{color:#aebdd3;font-size:15px}
 .tot output{display:block;font:400 clamp(18px,2.1vw,30px)/1.25 Unbounded;letter-spacing:-.035em}
@@ -100,11 +101,11 @@ h1 i{display:block;font-style:normal}
 
 /* shoshilinch */
 .urg{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,7vw,120px);align-items:start}
-.signs{display:grid;gap:0}
+.urg{grid-template-rows:auto 1fr}.signs{display:grid;gap:0;grid-area:1/2/3}
 .signs button{display:flex;justify-content:space-between;gap:20px;text-align:left;padding:20px 0;border:0;border-bottom:1px solid #aebfd2;background:none;cursor:pointer;font-size:clamp(18px,1.6vw,22px);transition:padding .45s var(--ease),color .3s}
 .signs button:after{content:"";flex:none;width:22px;height:22px;margin-top:5px;border-radius:50%;border:1.5px solid #8b9db5;transition:.3s}
 .signs button[aria-pressed=true]{padding-left:14px;color:#c22f3d;font-weight:500}.signs button[aria-pressed=true]:after{background:#c22f3d;border-color:#c22f3d;box-shadow:inset 0 0 0 5px var(--bg)}
-.verd{position:sticky;top:110px;margin-top:36px;border-radius:32px;padding:clamp(26px,3vw,44px);background:var(--ice);transition:background .5s,color .5s}
+.verd{position:sticky;top:110px;border-radius:32px;padding:clamp(26px,3vw,44px);background:var(--ice);transition:background .5s,color .5s}
 .verd h3{font-size:clamp(21px,2.2vw,32px)}.verd p{margin:14px 0 26px}
 .verd.hot{background:#c22f3d;color:#fff}
 
@@ -112,8 +113,8 @@ h1 i{display:block;font-style:normal}
 .lib{background:var(--ink);color:#fff;overflow:hidden}
 .track{display:flex;gap:18px;margin-top:clamp(36px,5vw,64px);overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--pad);padding-bottom:24px;scrollbar-color:#3a4d6d transparent}
 .track a{flex:0 0 min(350px,78vw);scroll-snap-align:start;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;border-radius:28px;padding:30px;background:#14233c;transition:background .4s,transform .6s var(--ease)}
-.track a:hover{background:var(--blue);transform:translateY(-8px)}
-.track h3{font-size:23px;line-height:1.22}.track p{color:#bccae0;margin-top:14px}.track a:hover p{color:#e4ecff}.track span{font-size:15px;color:#9fb1cc}.track a:hover span{color:#fff}
+@media(hover:hover){.track a:hover{background:var(--blue);transform:translateY(-8px)}}
+.track h3{font-size:23px;line-height:1.22}.track p{color:#bccae0;margin-top:14px}@media(hover:hover){.track a:hover p{color:#e4ecff}}.track span{font-size:15px;color:#9fb1cc}@media(hover:hover){.track a:hover span{color:#fff}}
 
 /* savol */
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,7vw,120px)}
@@ -147,28 +148,50 @@ footer nav{flex-wrap:wrap;gap:8px 28px}footer nav span{margin-left:auto}
 .mob{display:none}
 .js .rv{opacity:0;transform:translateY(44px);transition:opacity .9s,transform 1.1s var(--ease)}.js .rv.in{opacity:1;transform:none}
 
-@media(max-width:1000px){header nav{display:none}.facts{gap:26px}.urg,.faq,.bk{grid-template-columns:minmax(0,1fr)}.verd{position:static}}
+@media(max-width:1000px){header nav{display:none}.facts{gap:26px}.urg,.faq,.bk{grid-template-columns:minmax(0,1fr)}.verd{position:static;margin-top:0}.signs{grid-area:auto}}
 @media(max-width:759px){
-body{padding-bottom:78px}
+section{padding-block:68px}.sub{margin-top:14px}
+.bk dd a{display:inline-block;padding-block:7px}.logo{padding-block:10px}.verd{scroll-margin-bottom:96px}.urg{gap:26px}
 .demo{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header{height:64px;margin-bottom:-64px}header .btn{display:none}
-#hero{justify-content:flex-start;padding-top:92px}
-#hero:before{right:50%;translate:50% 0;top:44%;width:100%}
-.hs{margin:18px 0 20px}.facts{display:none}
-.acts .btn{min-height:52px;padding:12px 22px}
-.step{align-items:flex-end;padding-bottom:104px;min-height:135vh}.step>div{width:100%}
-.step p{margin:14px 0 16px;font-size:17px}
-.rail ol{right:10px}
-.row{grid-template-columns:30px 1fr auto;gap:4px 14px;padding:18px 0;margin:0}.row .n{padding:0;grid-column:2/4}.row .c{grid-column:2;text-align:left;color:var(--blue)}.row:hover,.row.sel{padding-inline:0;background:none}.q{grid-column:3;display:none}.row.sel .q.y{display:flex}
+.row{grid-template-columns:30px minmax(0,1fr) auto;gap:4px 14px;padding:18px 0;margin:0}.row .n{padding:0;grid-column:2/4}.row .c{grid-column:2;grid-row:2;text-align:left;color:var(--blue)}.row:hover,.row.sel{padding-inline:0;background:none}.q{grid-column:3;grid-row:2;display:none;margin-block:-10px;width:112px}.q button{width:38px}.row.sel .q.y{display:flex}
 .tot{bottom:88px;padding:16px 18px;border-radius:24px}.tot{gap:10px}.tot>div{flex-basis:100%}.tot .btn{width:100%;min-height:46px;padding-block:8px}.tot span{font-size:14px}
 .mob{position:fixed;inset:auto 0 0;z-index:28;display:grid;grid-template-columns:1fr 1.5fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(232,238,245,.95);backdrop-filter:blur(12px)}
 .mob .btn{min-height:52px;padding:8px;min-width:0}
+.mob{transition:transform .35s var(--ease)}.mob.off{transform:translateY(110%)}
+.tot.none{display:none}
+.urg,.faq,.bk{gap:32px}.track a{min-height:250px;padding:24px}.track h3{font-size:20px}
+form{border-radius:28px;padding:24px 20px}.when{display:grid;grid-template-columns:1fr 1fr}.when label{min-width:0}.when span{text-align:center;padding:12px 8px}.when legend{grid-column:1/-1}
+form .btn{width:100%}.bk dl{margin:28px 0 0}
+footer .big{margin-top:0}footer nav span{margin-left:0;flex-basis:100%}
+footer nav a{padding:12px 0}
+}
+/* tik turgan telefon: matn tish tagida qotib turadi, ustma-ust tushmaydi */
+@media(max-width:759px) and (orientation:portrait){
+#hero{justify-content:flex-start;padding-top:clamp(76px,11svh,96px)}
+#hero:before{right:50%;translate:50% 0;top:44%;width:100%;opacity:var(--ho,1)}
+.hs{margin:16px 0 18px}.facts{display:none}
+.acts{gap:10px}.acts .btn{flex:1 1 auto;min-height:52px;padding:10px 14px;font-size:16px}
+.step{min-height:115svh;padding-bottom:96px;align-items:flex-end}.step>div{width:100%}
+.step h2{font-size:clamp(25px,7.6vw,40px)}
+.step p{margin:10px 0 12px;font-size:clamp(16px,4.4vw,18px);line-height:1.5}
+.gl .step{padding:0}
+.gl .step>div{position:fixed;left:0;right:0;bottom:calc(88px + env(safe-area-inset-bottom));padding-inline:var(--pad);opacity:0;pointer-events:none;will-change:opacity,transform}
+.rail ol{inset:82px var(--pad) auto;translate:none;grid-template-columns:repeat(4,1fr);gap:6px}
+.rail li{width:auto;height:3px}.rail li:before{transform:scaleX(var(--f,0));transform-origin:left}
+}
+/* yotiq telefon */
+@media(max-height:500px) and (orientation:landscape){
+.mob{display:none}header .btn{display:inline-flex}body{padding-bottom:0}.tot{bottom:12px}
+.facts{display:none}#hero{min-height:max(100svh,330px);padding-block:76px 24px}
+h1,.top{--h:clamp(34px,6vw,52px)}h1{font-size:var(--h)}.hs{margin:14px 0 16px;font-size:16px;max-width:34ch}
+.step h2{font-size:28px}.step p{margin:10px 0 12px;font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.js .say b{color:inherit}}
 </style>
 </head>
 <body>
-<div class="demo">Demo: Dr Mirjalol uchun taklif-sayt. Ma'lumotlar ochiq Instagram va Telegram sahifalaridan olingan.</div>
+<div class="demo">Demo: Dr Mirjalolga taklif uchun namuna sayt</div>
 <header class="p" id="hd"><a class="logo" href="#hero">Dr Mirjalol</a>
 <nav aria-label="Asosiy"><a href="#narx">Narxlar</a><a href="#ogriq">Tishim og'riyapti</a><a href="#bilim">Maslahatlar</a><a href="#savol">Savollar</a></nav>
 <a class="btn" href="#yozilish">Yozilish</a></header>
@@ -178,61 +201,62 @@ header{height:64px;margin-bottom:-64px}header .btn{display:none}
 <section id="hero" class="p sc">
 <div class="top"><h1><span><i>Kulishdan</i></span><span><i>tortinmang</i></span></h1>
 <button type="button" class="ava" id="ava" aria-label="Mirjalol Alisherovich surati"><img src="img/mirjalol.jpg" width="320" height="320" alt="" draggable="false"></button></div>
-<p class="hs fade">Mirjalol Alisherovich, estetik stomatolog va xirurg-ortoped. Chilonzor 83, Bunyodkor stadioni orqasida.</p>
+<p class="hs fade">Men Mirjalol Alisherovich, stomatologman. Chilonzorda, Bunyodkor stadionining orqasida qabul qilaman.</p>
 <div class="acts fade"><a class="btn" href="#yozilish">Qabulga yozilish</a><a class="btn l" href="#narx">Narxlarni ko'rish</a></div>
 <div class="facts fade"><span><b>11:00–23:00</b> qabul</span><span><b>61 ming</b> Instagram obunachisi</span><span><b>Zoom 4</b> oqartirish</span></div>
 </section>
-<section class="step sc p"><div><h2>Avval tozalaymiz</h2><p>Tish toshi oddiy cho'tka bilan ketmaydi. Ultratovush toshni, Air-Flow dog'larni oladi, keyin yuza silliqlanadi va ftorlanadi.</p><div class="pr">400 ming so'm<small>5 bosqichli tozalash, yangi yilgacha, 20 kishi uchun</small></div></div></section>
-<section class="step sc p"><div><h2>Keyin oqartiramiz</h2><p>Zoom 4: maxsus gel va lampa. Natija odatda 1–2 seansda ko'rinadi. Karies bo'lsa, avval u davolanadi.</p><div class="pr">200–500 $</div></div></section>
-<section class="step sc p"><div><h2>Yemirilganini yopamiz</h2><p>Sirkoniy qoplama singan yoki ko'p yemirilgan tishni himoya qiladi va tabiiy tishdek ko'rinadi.</p><div class="pr">100–170 $<small>bitta tish uchun, sifatiga qarab</small></div></div></section>
-<section class="step sc p"><div><h2>Xohlasangiz, yaltiratamiz</h2><p>Skays: tish yuzasiga o'rnatiladigan kichik bezak tosh.</p><div class="pr">Narxi ko'rikda aytiladi</div></div></section>
+<section class="step sc p"><div><h2>Avval tish toshini olamiz</h2><p>Uni uyda cho'tka bilan ketkazib bo'lmaydi. Toshni ultratovushda tushiramiz, dog'ini Air-Flow bilan yuvamiz, keyin silliqlab, ftor surtamiz.</p><div class="pr">400 ming so'm<small>yangi yilgacha, faqat 20 kishiga</small></div></div></section>
+<section class="step sc p"><div><h2>Sarg'aygan bo'lsa, oqartiramiz</h2><p>Zoom 4 bilan: tishga gel surtamiz, ustidan lampa tutamiz. Karies bo'lsa, oldin o'shani davolaymiz.</p><div class="pr">200–500 $</div></div></section>
+<section class="step sc p"><div><h2>Singan tishga qoplama qo'yamiz</h2><p>Tish singan yoki ko'p yemirilgan bo'lsa, ustidan sirkoniy kiydiramiz. Rangi o'z tishingizga o'xshaydi.</p><div class="pr">100–170 $<small>bitta tishga, sifatiga qarab</small></div></div></section>
+<section class="step sc p"><div><h2>Skays ham qo'yamiz</h2><p>Tishga yopishtiriladigan mayda, yaltiroq tosh. Qiziq bo'lsa, qabulda gaplashamiz.</p><div class="pr">Narxini so'rang</div></div></section>
 </div>
 
 <section class="p">
-<p class="say" id="say">Mening ishim — nafaqat tishlarni davolash, balki chiroyli tabassum ulashish. Har bir insonning tabassumi o'ziga xos.</p>
-<div class="who rv"><div><strong>Mirjalol Alisherovich</strong>Estetik stomatolog, xirurg-ortoped</div><div><strong>Original materiallar</strong>Plombalarda Estelite ishlatiladi</div><div><strong>Bepul javob</strong>Savolingizni Telegram'da yozing</div></div>
+<p class="say" id="say">Ishlatadigan materiallarimiz hammasi original, oddiy narsa ishlatmaymiz. Plombalarning eng sifatlisini ishlatamiz.</p>
+<div class="who rv"><div><strong>Mirjalol Alisherovich</strong>Estetik stomatolog, xirurg-ortoped</div><div><strong>Estelite</strong>Plombaga shuni qo'yamiz</div><div><strong>Savolingiz bormi?</strong>Telegram'ga yozing, javobi bepul</div></div>
 </section>
 
 <section class="p" id="narx">
-<div class="nh rv"><h2>Narxlar ochiq</h2><p class="sub">Kerakli muolajalarni belgilang, taxminiy jami pastda chiqadi.</p></div>
+<div class="nh rv"><h2>Nima qancha turadi</h2><p class="sub">Keraklisini belgilang, taxminan qancha bo'lishini hisoblab beradi.</p></div>
 <div class="rows" id="rows"></div>
-<div class="tot"><div><span id="tl">Hali hech narsa tanlanmagan</span><output id="ts">Muolajani belgilang</output></div><button class="btn" id="tb">Shu ro'yxat bilan yozilish</button></div>
-<p class="src">Narxlar shifokorning 2026-yil 16-iyundagi <a href="https://t.me/drmrjalolstom11/285" target="_blank" rel="noopener">Telegram postidan</a> olingan, tozalash esa 19-dekabrdagi aksiya narxi. Yakuniy narx ko'rikdan keyin aytiladi.</p>
+<div class="tot"><div><span id="tl">Hali hech narsa tanlanmagan</span><output id="ts">Muolajani belgilang</output></div><button class="btn" id="tb">Shularga yozilish</button></div>
+<p class="src">Narxlar 2026-yil 16-iyundagi <a href="https://t.me/drmrjalolstom11/285" target="_blank" rel="noopener">Telegram postidan</a>, tozalashniki 19-dekabrdagi aksiyadan. Aniq narxni tishingizni ko'rib aytamiz.</p>
 </section>
 
 <section class="p" id="ogriq"><div class="urg">
-<div class="rv"><h2>Kutsa bo'ladimi?</h2><p class="sub">Sizda bor belgini bosing.</p>
-<div class="verd" id="verd" aria-live="polite"><h3></h3><p></p><a class="btn l" href="tel:+998997179735">99 717 97 35</a></div></div>
+<div class="rv"><h2>Kutib tursa bo'ladimi?</h2><p class="sub">O'zingizda borini bosing.</p>
+</div>
 <div class="signs rv" id="signs"></div>
+<div class="verd" id="verd" aria-live="polite"><h3></h3><p></p><a class="btn l" href="tel:+998997179735">99 717 97 35</a></div>
 </div></section>
 
-<section class="lib" id="bilim"><h2 class="p rv">Shifokordan o'qing</h2><div class="track p" id="track" tabindex="0" role="region" aria-label="Maqolalar"></div></section>
+<section class="lib" id="bilim"><h2 class="p rv">Telegram'da yozganlarim</h2><div class="track p" id="track" tabindex="0" role="region" aria-label="Maqolalar"></div></section>
 
-<section class="p" id="savol"><div class="faq"><h2 class="rv">Ko'p so'rashadi</h2><div class="rv">
-<details open><summary>Qaysi qoplama yaxshi?</summary><p>Sirkoniy juda mustahkam va tabiiy tishga o'xshaydi. To'liq keramika eng tabiiy ko'rinadi, old tishlar uchun mos. Metall-keramikaning ichi metall, usti keramika.</p></details>
-<details><summary>Breket nechchi yoshda qo'yiladi?</summary><p>Eng qulay davr 12–35 yosh, lekin 40 yoshdan keyin ham qo'yish mumkin.</p></details>
-<details><summary>Aql tishini albatta oldirish kerakmi?</summary><p>Yo'q. To'g'ri chiqqan, og'rimaydigan va tozalash oson bo'lsa, qoldirish mumkin. Qaror panoramik rentgen va ko'rikdan keyin qabul qilinadi.</p></details>
-<details><summary>Oqartirishdan keyin nima mumkin emas?</summary><p>24–48 soat qahva, choy, kola va rang beruvchi ovqatlardan saqlaning.</p></details>
-<details><summary>Plomba necha yil turadi?</summary><p>Aniq bir muddat yo'q: material, tish holati, chaynash bosimi va gigiyenaga bog'liq. To'g'ri parvarish qilinsa, yillar davomida xizmat qiladi.</p></details>
-<details><summary>Qancha vaqtda bir ko'rikka borish kerak?</summary><p>Og'riq bo'lmasa ham har 6 oyda.</p></details>
+<section class="p" id="savol"><div class="faq"><h2 class="rv">Ko'p so'raladigan savollar</h2><div class="rv">
+<details open><summary>Qaysi qoplama yaxshi?</summary><p>Old tishga ko'pincha to'liq keramika qo'yiladi, eng tabiiy ko'rinadigani shu. Sirkoniy mustahkam, ko'rinishi ham chiroyli. Metall-keramikaning ichi metall, usti keramika bo'ladi.</p></details>
+<details><summary>Breket nechchi yoshda qo'yiladi?</summary><p>12 yoshdan 35 yoshgacha qo'ydirgan yaxshi. 40 dan oshgan bo'lsangiz ham kech emas, qo'ysa bo'ladi.</p></details>
+<details><summary>Aql tishini albatta oldirish kerakmi?</summary><p>Shart emas. To'g'ri chiqqan bo'lsa, og'rimasa va cho'tka yetib borsa, tursa bo'ladi. Panoramik rentgenga qarab hal qilamiz.</p></details>
+<details><summary>Oqartirgandan keyin nima yeb-ichmaslik kerak?</summary><p>Bir-ikki kun choy, qahva, kola ichmang. Tishni bo'yaydigan ovqatlarni ham yemay turing.</p></details>
+<details><summary>Plomba necha yilga yetadi?</summary><p>Aniq yil aytib bo'lmaydi. Materialiga, tishning ahvoliga va qanday tozalashingizga bog'liq. Yaxshi qarasangiz, yillab turadi.</p></details>
+<details><summary>Ko'rikka qachon-qachon kelish kerak?</summary><p>Yarim yilda bir marta, hech narsa og'rimasa ham.</p></details>
 </div></div></section>
 
 <section class="p" id="yozilish"><div class="bk">
-<div><h2 class="rv">Qachon kelasiz?</h2>
-<dl class="rv"><div><dt>Manzil</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Bunyodkor+Stadium+Tashkent" target="_blank" rel="noopener">Chilonzor 83</a>, Bunyodkor stadioni orqa tomoni</dd></div>
-<div><dt>Yo'l</dt><dd>Metroga yaqin, mashina uchun kirish yo'li bor</dd></div>
-<div><dt>Qabul vaqti</dt><dd>11:00–23:00, oldindan yozilib</dd></div>
+<div><h2 class="rv">Qabulga yozilish</h2>
+<dl class="rv"><div><dt>Manzil</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Bunyodkor+Stadium+Tashkent" target="_blank" rel="noopener">Chilonzor 83</a>, Bunyodkor stadionining orqasi</dd></div>
+<div><dt>Qanday kelinadi</dt><dd>Metroga yaqin, mashinada ham kirsa bo'ladi</dd></div>
+<div><dt>Ish vaqti</dt><dd>11:00–23:00, oldindan yozilib keling</dd></div>
 <div><dt>Telefon va Telegram</dt><dd><a href="tel:+998997179735">99 717 97 35</a><br><a href="https://t.me/Drmrjalol_stom" target="_blank" rel="noopener">@Drmrjalol_stom</a></dd></div></dl></div>
 <form id="f" class="rv">
 <label>Ismingiz<input name="n" autocomplete="name" required></label>
-<label>Telefon raqamingiz<input name="p" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998" required></label>
-<label>Nima qilmoqchisiz?<textarea name="s" rows="2">Konsultatsiya</textarea></label>
-<fieldset class="when"><legend>Qulay kun</legend><label><input type="radio" name="w" value="Bugun" checked><span>Bugun</span></label><label><input type="radio" name="w" value="Ertaga"><span>Ertaga</span></label><label><input type="radio" name="w" value="Shu hafta"><span>Shu hafta</span></label><label><input type="radio" name="w" value="Keyinroq"><span>Keyinroq</span></label></fieldset>
-<button class="btn">Telegram'da davom etish</button>
-<p id="msg" role="status">Tayyor xabar Telegram'da ochiladi, uni o'zingiz yuborasiz.</p>
+<label>Telefoningiz<input name="p" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998" required></label>
+<label>Nima bezovta qilyapti?<textarea name="s" rows="2" placeholder="Masalan, tishim og'riyapti"></textarea></label>
+<fieldset class="when"><legend>Qachon kelasiz?</legend><label><input type="radio" name="w" value="Bugun" checked><span>Bugun</span></label><label><input type="radio" name="w" value="Ertaga"><span>Ertaga</span></label><label><input type="radio" name="w" value="Shu hafta"><span>Shu hafta</span></label><label><input type="radio" name="w" value="Keyinroq"><span>Keyinroq</span></label></fieldset>
+<button class="btn">Telegram'dan yuborish</button>
+<p id="msg" role="status">Telegram ochiladi, xabar yozilgan bo'ladi. Yuborish tugmasini bossangiz bo'ldi.</p>
 </form></div></section>
 </main>
-<footer class="p"><div class="big" aria-hidden="true">Dr Mirjalol</div><nav aria-label="Ijtimoiy tarmoqlar"><a href="https://www.instagram.com/dr.mrjalol_stom/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/drmrjalolstom11" target="_blank" rel="noopener">Telegram</a><a href="https://www.tiktok.com/@dr.mrjalol_stom" target="_blank" rel="noopener">TikTok</a><span>Saytdagi ma'lumot shifokor ko'rigini almashtirmaydi.</span></nav></footer>
+<footer class="p"><div class="big" aria-hidden="true">Dr Mirjalol</div><nav aria-label="Ijtimoiy tarmoqlar"><a href="https://www.instagram.com/dr.mrjalol_stom/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/drmrjalolstom11" target="_blank" rel="noopener">Telegram</a><a href="https://www.tiktok.com/@dr.mrjalol_stom" target="_blank" rel="noopener">TikTok</a><span>Bu yerdagi maslahatlar ko'rikning o'rnini bosmaydi.</span></nav></footer>
 <div class="mob"><a class="btn l" href="tel:+998997179735">Qo'ng'iroq</a><a class="btn" href="#yozilish">Yozilish</a></div>
 
 <script>
@@ -241,26 +265,32 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(x,a=0,b=1)=
 /* skroll hikoyasi */
 const sc=$$('.sc'),stage=$('#stage'),rail=$('#rail'),lis=$$('#rail li');
 window.storyT=()=>{const m=innerHeight/2;let t=0;for(let i=0;i<sc.length;i++){const r=sc[i].getBoundingClientRect(),c=r.top+r.height/2;if(c<=m){t=i;if(sc[i+1]){const q=sc[i+1].getBoundingClientRect();t=i+cl((m-c)/(q.top+q.height/2-c))}}}return t};
+const port=matchMedia('(max-width:759px) and (orientation:portrait)'),stx=$$('.step>div'),htx=$$('.top,.hs,.acts');
 const A=[232,238,245],B=[11,22,40],hd=$('#hd');let last=0;
 const say=$('#say');say.innerHTML=say.textContent.split(' ').map(w=>`<b>${w}</b>`).join(' ');const ws=$$('#say b');
+/* telefon: matn faqat tish o'z joyiga ko'tarilgach chiqadi */
+window.pinText=()=>{const t=storyT(),pin=port.matches&&document.documentElement.classList.contains('gl'),off=Math.min(0,stage.getBoundingClientRect().bottom-innerHeight),up=cl(((window.toothH??1)-.9)/.1);
+stx.forEach((d,i)=>{if(!pin){d.style.opacity=d.style.transform='';return}const e=t-i-1,o=i===3&&e>0?1:cl((.47-Math.abs(e))/.17);d.style.opacity=o*up;d.style.transform=`translateY(${off-e*36}px)`});
+$('#hero').style.setProperty('--ho',pin?cl((.35-t)/.3):1);htx.forEach(d=>d.style.opacity=pin?cl((.42-t)/.24):'')};
 function onS(){const t=storyT(),k=cl((t-.25)/.4),y=scrollY,sr=stage.getBoundingClientRect(),inS=sr.bottom>70;
 stage.style.setProperty('--sb',`rgb(${A.map((a,i)=>Math.round(a+(B[i]-a)*k))})`);
 rail.classList.toggle('on',t>.6);lis.forEach((l,i)=>l.style.setProperty('--f',cl(t-i-.3)));
-const lib=$('#bilim').getBoundingClientRect(),yz=$('#yozilish').getBoundingClientRect();
+const yz=$('#yozilish').getBoundingClientRect();pinText();
+$('.mob').classList.toggle('off',yz.top<innerHeight*.55);
 hd.classList.toggle('dark',(inS&&k>.5));hd.classList.toggle('solid',!inS);hd.classList.toggle('up',y>last&&y>innerHeight*.6);if(Math.abs(y-last)>4)last=y;
 const r=say.getBoundingClientRect(),q=cl((innerHeight*.86-r.top)/(r.height+innerHeight*.3));ws.forEach((w,i)=>w.classList.toggle('on',i/ws.length<q))}
-let tick=0;addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(()=>{tick=0;onS()})}},{passive:true});addEventListener('resize',onS);onS();
+let tick=0;addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(()=>{tick=0;onS()})}},{passive:true});addEventListener('resize',onS);addEventListener('load',onS);onS();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8%'});$$('.rv').forEach(e=>io.observe(e));
 
 /* narx: nom, izoh, min, max, valyuta (s=ming so'm, d=$), dona */
-const P=[["Professional tozalash","5 bosqichli, yangi yilgacha aksiya",400,400,'s',0],
-["Badiiy restavratsiya (plomba)","Estelite plomba",300,500,'s',1],
+const P=[["Professional tozalash","5 bosqichli, aksiya yangi yilgacha",400,400,'s',0],
+["Plomba","Badiiy restavratsiya, Estelite",300,500,'s',1],
 ["Old tish restavratsiyasi","",50,50,'d',1],
-["Zoom 4 oqartirish","Original tizim",200,500,'d',0],
+["Zoom 4 oqartirish","Amerikaniki, original",200,500,'d',0],
 ["Sirkoniy qoplama","Sifatiga qarab",100,170,'d',1],
 ["Keramik qoplama","",500,800,'s',1],
 ["Implant","",250,250,'d',1],
-["Metall breket","Taxminan",500,500,'d',0],
+["Metall breket","Tepa va pastga",500,500,'d',0],
 ["Keramik breket","",800,800,'d',0],
 ["Tish olish","",300,500,'s',1],
 ["Aql tishini olish","Qiyinligiga qarab",400,100,'x',0]];
@@ -270,7 +300,7 @@ const cost=p=>p[4]==='x'?"400 ming so'm – 100 $":p[4]==='s'?som(p[2],p[3]):rg(
 $('#rows').innerHTML=P.map((p,i)=>`<div class="row" data-i="${i}"><label><input type="checkbox"><span class="n">${p[0]}${p[1]?`<small>${p[1]}</small>`:''}</span></label><div class="q ${p[5]?'y':''}"><button type="button" data-d="-1" aria-label="${p[0]}: kamaytirish">−</button><span>1 ta</span><button type="button" data-d="1" aria-label="${p[0]}: ko'paytirish">+</button></div><span class="c">${cost(p)}</span></div>`).join('');
 let shown=[0,0,0,0],raf;
 function sum(){let v=[0,0,0,0],x=0,n=0;P.forEach((p,i)=>{if(!st[i])return;n++;if(p[4]==='x')x=1;else{const o=p[4]==='s'?0:2;v[o]+=p[2]*st[i];v[o+1]+=p[3]*st[i]}});
-$('#tl').textContent=n?`Taxminiy jami, ${n} xil muolaja`:'Hali hech narsa tanlanmagan';
+$('.tot').classList.toggle('none',!n);$('#tl').textContent=n?`Taxminan, ${n} ta xizmat`:'Hali hech narsa tanlanmagan';
 const from=shown.slice(),t0=performance.now();cancelAnimationFrame(raf);
 const draw=now=>{const k=calm?1:1-Math.pow(1-cl((now-t0)/500),3);shown=v.map((a,i)=>Math.round(from[i]+(a-from[i])*k));const o=[];if(v[1])o.push(som(shown[0],shown[1]));if(v[3])o.push(rg(shown[2],shown[3])+' $');if(x)o.push('aql tishi alohida');$('#ts').textContent=n?o.join(' + '):'Muolajani belgilang';if(k<1)raf=requestAnimationFrame(draw)};draw(t0)}
 function setRow(r,n){const i=+r.dataset.i;st[i]=n;r.classList.toggle('sel',n>0);r.querySelector('input').checked=n>0;r.querySelector('.q span').textContent=(n||1)+' ta';sum()}
@@ -281,20 +311,21 @@ $('#tb').onclick=()=>{const l=P.map((p,i)=>st[i]?p[0]+(p[5]&&st[i]>1?` (${st[i]}
 /* surat: sensorli ekranda bosilganda kattalashadi */
 {const a=$('#ava');a.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')a.classList.toggle('on')});document.addEventListener('pointerdown',e=>{if(!a.contains(e.target))a.classList.remove('on')})}
 
+sum();
 /* belgilar */
 const SG=["Yuzim shishgan","Og'zimni ochish qiyin","Tishim urib og'riyapti","Isitmam chiqqan","Tishdan yiring chiqyapti","Og'riq 2 kundan oshdi"];
 $('#signs').innerHTML=SG.map(s=>`<button type="button" aria-pressed="false">${s}</button>`).join('');
 function vd(){const on=$$('#signs [aria-pressed=true]').map(b=>b.textContent),v=$('#verd');v.classList.toggle('hot',on.length>0);
-v.querySelector('h3').textContent=on.length?"Kutmang, hozir qo'ng'iroq qiling":"Belgi yo'q bo'lsa, tinch yoziling";
-v.querySelector('p').textContent=on.length?"Bu pulpit yoki absess belgisi bo'lishi mumkin va o'z-o'zidan o'tmaydi."+(on.includes(SG[0])||on.includes(SG[1])||on.includes(SG[3])?" Nafas olish yoki yutish qiyinlashsa, darhol 103 ga qo'ng'iroq qiling.":""):"Shifokorga borguncha og'zingizni iliq tuzli suv bilan chayishingiz mumkin. Issiq kompress qo'ymang."}
-$('#signs').onclick=e=>{const b=e.target.closest('button');if(b){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');vd()}};vd();
+v.querySelector('h3').textContent=on.length?"Kutmang, hozir telefon qiling":"Bularning birortasi ham yo'qmi?";
+v.querySelector('p').textContent=on.length?"Bu pulpit yoki absess bo'lishi mumkin. O'zi o'tib ketmaydi."+(on.includes(SG[0])||on.includes(SG[1])||on.includes(SG[3])?" Nafas olish yoki yutinish qiyin bo'lsa, darrov 103 ga tering.":""):"Unda bemalol yozilib kelavering. Og'risa, kelguncha og'zingizni iliq tuzli suvda chaying, issiq narsa bosmang."}
+$('#signs').onclick=e=>{const b=e.target.closest('button');if(b){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');vd();if(innerWidth<1000&&$$('#signs [aria-pressed=true]').length===1)$('#verd').scrollIntoView({block:'nearest'})}};vd();
 
-const L=[[343,"Tish toshi nega xavfli","Qanday paydo bo'ladi va milkka nima qiladi"],[321,"Aql tishini oldirish kerakmi","Qachon qoldirsa bo'ladi, qachon yo'q"],[218,"Breket faqat chiroy uchun emas","Qiyshiq tish nimalarga olib keladi"],[199,"Tish qoplamalari","Turlari va qachon qo'yilishi"],[187,"Oqartirish haqida","Tish nega sarg'ayadi va ikki usul"],[335,"Plomba qancha turadi","Muddat nimaga bog'liq"],[192,"Bolalarda karies","Sabablari va bosqichlari"]];
+const L=[[343,"Tish toshi nimasi bilan yomon","Qayerdan paydo bo'ladi, milkka nima qiladi"],[321,"Aql tishini oldirish kerakmi","Qachon tursa bo'ladi, qachon olish kerak"],[218,"Breket faqat chiroy uchun emas","Tish qiyshiq bo'lsa nima bo'ladi"],[199,"Tish qoplamalari","Qanaqasi bor, qachon qo'yiladi"],[187,"Tish nega sarg'ayadi","Klinikada va uyda oqartirish"],[335,"Plomba qancha turadi","Nimaga bog'liq"],[192,"Bolalarda karies","Nimadan boshlanadi"]];
 $('#track').innerHTML=L.map(l=>`<a href="https://t.me/drmrjalolstom11/${l[0]}" target="_blank" rel="noopener"><div><h3>${l[1]}</h3><p>${l[2]}</p></div><span>Telegram'da o'qish</span></a>`).join('');
 
-$('#f').onsubmit=e=>{e.preventDefault();const f=e.target;if(f.p.value.replace(/\D/g,'').length<9){$('#msg').textContent="Telefon raqamini to'liq yozing, masalan +998 90 123 45 67.";f.p.focus();return}
-const m=`Assalomu alaykum! Qabulga yozilmoqchiman.\nIsm: ${f.n.value.trim()}\nTelefon: ${f.p.value.trim()}\nMuolaja: ${f.s.value.trim()||'Konsultatsiya'}\nQulay kun: ${f.w.value}`;
-window.open('https://t.me/Drmrjalol_stom?text='+encodeURIComponent(m),'_blank','noopener');$('#msg').textContent="Telegram ochildi. Yozilish uchun xabarni yuborishni unutmang."};
+$('#f').onsubmit=e=>{e.preventDefault();const f=e.target;if(f.p.value.replace(/\D/g,'').length<9){$('#msg').textContent="Raqamni to'liq yozing, masalan +998 90 123 45 67.";f.p.focus();return}
+const m=`Assalomu alaykum, qabulga yozilmoqchi edim.\nIsm: ${f.n.value.trim()}\nTelefon: ${f.p.value.trim()}\nNima uchun: ${f.s.value.trim()||'Konsultatsiya'}\nQachon: ${f.w.value}`;
+window.open('https://t.me/Drmrjalol_stom?text='+encodeURIComponent(m),'_blank','noopener');$('#msg').textContent="Telegram ochildi, endi xabarni yuborib qo'ying."};
 </script>
 <script src="lib/three.min.js"></script>
 <script src="tooth.js"></script>
